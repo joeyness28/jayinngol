@@ -1,0 +1,1 @@
+SELECT * FROM barangay_db.residents;

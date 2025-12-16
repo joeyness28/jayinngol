@@ -1,0 +1,7 @@
+CREATE TABLE residents (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    sex VARCHAR(10) NOT NULL,
+    contact_no VARCHAR(20)
+);
